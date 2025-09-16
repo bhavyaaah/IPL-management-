@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Management - The Ultimate Fan Hub</title>
+    <link rel="stylesheet" href="ipl.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">IPL Management</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#teams">Teams</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="page-section hero-section">
+            <div class="hero-content">
+                <h1>Experience the Thrill of IPL</h1>
+                <p>Your one-stop destination for all things cricket.</p>
+            </div>
+            
+            <article class="content-box">
+                <h2>Latest News</h2>
+                <div id="news-container">
+                    </div>
+            </article>
+
+            <article class="content-box">
+                <h2>Upcoming Matches</h2>
+                <div id="upcoming-matches">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Match</th>
+                                <th>Venue</th>
+                                <th>Time</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025-10-01</td>
+                                <td>MI vs CSK</td>
+                                <td>Wankhede Stadium, Mumbai</td>
+                                <td>19:30</td>
+                            </tr>
+                            <tr>
+                                <td>2025-10-02</td>
+                                <td>RCB vs KKR</td>
+                                <td>M. Chinnaswamy Stadium, Bengaluru</td>
+                                <td>19:30</td>
+                            </tr>
+                            <tr>
+                                <td>2025-10-03</td>
+                                <td>RR vs PBKS</td>
+                                <td>Sawai Mansingh Stadium, Jaipur</td>
+                                <td>15:30</td>
+                            </tr>
+                            <tr>
+                                <td>2025-10-04</td>
+                                <td>SRH vs LSG</td>
+                                <td>Rajiv Gandhi International Stadium, Hyderabad</td>
+                                <td>19:30</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+        </section>
+
+        <section id="about" class="page-section content-section">
+            <div class="content-container">
+                <h2>About Us</h2>
+                <p>Welcome to IPL Management, the premier hub for all Indian Premier League enthusiasts. Our mission is to provide fans with the most up-to-date information, engaging content, and a platform to celebrate the spirit of cricket. From in-depth team profiles to real-time match updates, we've got everything you need to stay connected to your favorite sport.</p>
+            </div>
+        </section>
+
+        <section id="teams" class="page-section content-section">
+            <h2>Teams</h2>
+            <div id="teams-container">
+                </div>
+        </section>
+
+ <section id="tickets" class="page-section content-section">
+            <h2>Book Tickets</h2>
+            <form id="booking-form">
+                <label for="booking-name">Name:</label>
+                <input type="text" id="booking-name" name="booking-name" required> <br>
+                <label for="booking-email">Email:</label>
+                <input type="email" id="booking-email" name="booking-email" required><br>
+                <label for="match">Select a Match:</label>
+                <select id="match" name="match" required>
+                    <option value="">-- Select Match --</option>
+                    <option value="CSKvsMI">20 Sept 2025 - CSK vs MI</option>
+                    <option value="RCBvsKKR">22 Sept 2025 - RCB vs KKR</option>
+                    <option value="SRHvsDC">25 Sept 2025 - SRH vs DC</option>
+                </select>
+                <br>
+                <label for="tickets">Number of Tickets:</label>
+                <input type="number" id="tickets" name="tickets" min="1" max="10" required><br><br>
+                
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+    
+        <section id="contact" class="page-section contact-section">
+            <h2>Contact Us</h2>
+            <p>Have a question or a comment? We'd love to hear from you. Fill out the form below and we'll get back to you as soon as possible.</p>
+            
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <article class="map-container">
+                <h3>Our Office Location</h3>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31105.77259496032!2d77.58782357771343!3d12.969130761352427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1678122dd3a3%3A0x6b4c80e14a210d19!2sM.+Chinnaswamy+Stadium!5e0!3m2!1sen!2sin!4v1695420247716!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"></iframe>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 IPL Management. All rights reserved.</p>
+    </footer>
+
+    <script src="ipl.js"></script>
+</body>
+</html>

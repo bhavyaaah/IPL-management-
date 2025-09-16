@@ -1,0 +1,223 @@
+/* Universal Selector: Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Base Styles */
+body {
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Group Selector: Common styling for headings */
+h1, h2, h3 {
+    color: #004d99; /* Deep blue for headings */
+    margin-bottom: 20px;
+}
+
+/* Inline CSS Example (though better to use class) */
+/* This is just for demonstration purposes based on user request */
+.contact-message u { 
+    color: #ff9900; 
+}
+
+/* Header and Navigation */
+header {
+    background-color: #004d99;
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff9900; /* Vibrant orange for hover effect */
+}
+
+/* Main Content and Sections */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.page-section {
+    padding-top: 80px; /* Add padding for sticky header */
+    margin-top: -80px;
+    background: white;
+    padding: 40px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.hero-section {
+    background-image: url('https://placehold.co/1200x600/004d99/FFFFFF?text=IPL+is+Calling');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+    box-shadow: none;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    text-shadow: 2px 2px 4px #000;
+    color: white;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+/* Styling for the News Section */
+
+.news-article-title {
+    color: #ff9900; /* Sets the title color to a vibrant orange */
+}
+
+.news-article-content {
+    color: #333; /* Sets the content text to a dark gray for readability */
+}
+
+/* Add some padding for better spacing */
+#news-container .content-box {
+    padding: 20px;
+}
+
+.content-box {
+    background: #f9f9f9;
+    padding: 30px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Form Styling */
+#contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#contact-form label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#contact-form input, #contact-form textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+#contact-form button {
+    background-color: #ff9900;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+#contact-form button:hover {
+    background-color: #e68a00;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+    color: #333; /* Corrected: Explicitly setting the text color */
+}
+
+table th {
+    background-color: #f2f2f2;
+}
+
+/* List Styling */
+ol, ul {
+    list-style-position: inside;
+}
+
+ol li {
+    font-weight: bold;
+    color: #007acc;
+    margin-bottom: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+}
